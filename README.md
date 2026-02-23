@@ -12,6 +12,12 @@ Official implementation of the arcDiff method for faster and higher-quality imag
 
 This repository implements two key contributions that improve denoising diffusion models:
 
+<p align="center">
+  <img src="assets/overviews.png" width="100%" alt="arcDiff overview: quarter-circular arc reparameterization and dual estimation network">
+</p>
+
+*Overview of arcDiff: (left) Diffusion process reparameterized on a quarter-circular arc between image x₀ and noise ε; (right) U-Net simultaneously estimating both clean image x̂₀ and noise ε̂ from noisy input xₜ.*
+
 ### 1. Arc Reparameterization
 
 We reparameterize the diffusion process using the angle η on a quarter-circular arc between the image and noise:
@@ -43,12 +49,27 @@ Together, these improvements lead to:
   - Precision
   - Recall
 
+### CIFAR-10
+
+<p align="center">
+  <img src="assets/cifar10.png" width="90%" alt="arcDiff sample results on CIFAR-10">
+</p>
+
+### CelebA
+
+<p align="center">
+  <img src="assets/celeba.png" width="90%" alt="arcDiff sample results on CelebA">
+</p>
+
+### LSUN Church
+
+<p align="center">
+  <img src="assets/church.png" width="90%" alt="arcDiff sample results on LSUN Church">
+</p>
+
 ---
 
 ## Paper & Citation
-
-**Paper:** [Improving Denoising Diffusion Models via Simultaneous Estimation of Image and Noise](https://arxiv.org/abs/2310.17167)  
-**Authors:** Zhenkai Zhang, Krista A. Ehinger, Tom Drummond
 
 If you find this work useful, please cite:
 
