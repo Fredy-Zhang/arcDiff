@@ -16,7 +16,7 @@ This repository implements two key contributions that improve denoising diffusio
   <img src="assets/overviews.png" width="100%" alt="arcDiff overview: quarter-circular arc reparameterization and dual estimation network">
 </p>
 
-*Overview of arcDiff: (left) Diffusion process reparameterized on a quarter-circular arc between image x₀ and noise ε; (right) U-Net simultaneously estimating both clean image x̂₀ and noise ε̂ from noisy input xₜ.*
+*Overview of arcDiff: (left) Diffusion process reparameterized on a quarter-circular arc between image $x_0$ and noise $\epsilon$; (right) U-Net simultaneously estimating both clean image $\hat{x}_0$ and noise $\hat{\epsilon}$ from noisy input $x_t$.*
 
 ### 1. Arc Reparameterization
 
