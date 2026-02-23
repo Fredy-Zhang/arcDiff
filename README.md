@@ -1,1 +1,93 @@
 # arcDiff
+
+**Improving Denoising Diffusion Models via Simultaneous Estimation of Image and Noise**
+
+[![arXiv](https://img.shields.io/badge/arXiv-2310.17167-b31b1b.svg)](https://arxiv.org/abs/2310.17167)
+
+Official implementation of the arcDiff method for faster and higher-quality image generation through inverse diffusion processes.
+
+---
+
+## Overview
+
+This repository implements two key contributions that improve denoising diffusion models:
+
+### 1. Arc Reparameterization
+
+We reparameterize the diffusion process using the angle η on a quarter-circular arc between the image and noise:
+
+$$\sqrt{\bar{\alpha}} = \cos(\eta)$$
+
+This formulation:
+- **Eliminates two singularities** in the standard diffusion formulation
+- **Expresses diffusion evolution as a well-behaved ODE** (ordinary differential equation)
+- **Enables effective use of higher-order ODE solvers** such as Runge-Kutta methods for faster sampling
+
+### 2. Dual Estimation (Image + Noise)
+
+Our network simultaneously estimates both:
+- **Image (x₀)** — the clean image
+- **Noise (ε)** — the noise component
+
+Accurate estimation of both quantities is crucial at different stages of the inverse diffusion process. This dual estimation enables **more stable calculations** of the update step during sampling.
+
+---
+
+## Results
+
+Together, these improvements lead to:
+- **Faster generation** — ability to converge on high-quality images more quickly
+- **Higher quality** — as measured by:
+  - Fréchet Inception Distance (FID)
+  - Spatial Fréchet Inception Distance (sFID)
+  - Precision
+  - Recall
+
+---
+
+## Paper & Citation
+
+**Paper:** [Improving Denoising Diffusion Models via Simultaneous Estimation of Image and Noise](https://arxiv.org/abs/2310.17167)  
+**Authors:** Zhenkai Zhang, Krista A. Ehinger, Tom Drummond
+
+If you find this work useful, please cite:
+
+```bibtex
+@article{zhang2023improving,
+  title={Improving Denoising Diffusion Models via Simultaneous Estimation of Image and Noise},
+  author={Zhang, Zhenkai and Ehinger, Krista A and Drummond, Tom},
+  journal={arXiv preprint arXiv:2310.17167},
+  year={2023}
+}
+```
+
+---
+
+## Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/your-org/arcDiff.git
+cd arcDiff
+
+# Install dependencies (coming soon)
+pip install -r requirements.txt
+```
+
+---
+
+## Usage
+
+*(Usage instructions will be added as the codebase is developed.)*
+
+---
+
+## License
+
+This project is licensed under the Apache License 2.0 — see the [LICENSE](LICENSE) file for details.
+
+---
+
+## Acknowledgements
+
+We gratefully acknowledge support from the Simons Foundation, member institutions, and all contributors.
