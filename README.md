@@ -113,4 +113,4 @@ This project is licensed under the Apache License 2.0 — see the [LICENSE](LICE
 
 ## Acknowledgements
 
-We gratefully acknowledge support from the Simons Foundation, member institutions, and all contributors.
+This implementation is based on the [DDIM](https://github.com/ermongroup/ddim) codebase (Song et al., *Denoising Diffusion Implicit Models*, ICLR 2021). 
