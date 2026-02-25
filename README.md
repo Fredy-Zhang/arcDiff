@@ -2,9 +2,22 @@
 
 **Improving Denoising Diffusion Models via Simultaneous Estimation of Image and Noise**
 
-[![arXiv](https://img.shields.io/badge/arXiv-2310.17167-b31b1b.svg)](https://arxiv.org/abs/2310.17167)
+<p align="center">
+  <a href="https://proceedings.mlr.press/v222/zhang24b/zhang24b.pdf">
+    <img alt="Paper" src="https://img.shields.io/badge/Paper-PDF-blue">
+  </a>
+  <a href="https://proceedings.mlr.press/v222/zhang24b.html">
+    <img alt="PMLR" src="https://img.shields.io/badge/PMLR-v222-2ea44f">
+  </a>
+  <a href="https://proceedings.mlr.press/v222/zhang24b.bib">
+    <img alt="BibTeX" src="https://img.shields.io/badge/BibTeX-Download-orange">
+  </a>
+  <img alt="License" src="https://img.shields.io/badge/License-Apache%202.0-lightgrey">
+</p>
 
-Official implementation of the arcDiff method for faster and higher-quality image generation through inverse diffusion processes.
+Official implementation of **arcDiff**, a faster and higher-quality inverse diffusion method via:
+1) **Arc reparameterization** of the diffusion trajectory, and  
+2) **Dual estimation** of both clean image and noise.
 
 ---
 
